@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Which Web Pages Should SEO Teams Refresh First? Honest Content Decay Prioritization</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --accent: #0f766e;
+      --warn: #b45309;
+      --code-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.78rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+    }
+    .abstract-box {
+      background: #f8fafc;
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.98rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 0;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+      color: #0f172a;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin: 1.2rem 0 0.4rem;
+      color: #1e293b;
+    }
+    p { margin: 0.65rem 0; }
+    ul, ol { margin: 0.5rem 0 0.75rem 1.25rem; padding: 0; }
+    li { margin-bottom: 0.45rem; }
+    code {
+      background: var(--code-bg);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.85rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .kpi {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+    }
+    .kpi .num {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .kpi .lbl {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+    }
+    tr.highlight { background: #eff6ff; font-weight: 600; }
+    .chart-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1.1rem 0;
+      background: #ffffff;
+    }
+    .chart-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+    .chart-caption {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+      border-top: 1px dashed var(--border);
+      padding-top: 0.45rem;
+    }
+    .callout-warn {
+      background: #fffbeb;
+      border-left: 4px solid var(--warn);
+      padding: 0.9rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin: 0.85rem 0;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 1. TITLE + ABSTRACT -->
+  <header>
+    <div class="badge">FlyRank ML Internship Capstone &middot; Lane 2: Refresh &amp; Content Opportunity Scoring</div>
+    <h1>Which Web Pages Should SEO Teams Refresh First? Honest Content Decay Prioritization Under Client-Holdout Validation</h1>
+    <div class="meta">Author: <strong>Burhan Yasa</strong> &middot; Reproducible Research Artifact &middot; Seed: 42</div>
+    <div class="abstract-box">
+      <strong>Abstract:</strong> Editorial teams managing large content portfolios need to know which mature pages are most likely to lose organic search traffic so they can prioritize high-effort updates before visibility erodes. Using the FlyRank production search intelligence dataset (9.84 million daily warehouse rows audited in March 2026 and 16,726 eligible pages across 28 anonymized clients), we formulate content refresh triage as an out-of-sample ranking task. We benchmark an interpretable, leak-free Logistic Regression model trained on 15 pre-decision search and engagement signals against a frozen volume-and-staleness rule baseline under strict client-grouped holdout validation. On unseen holdout clients (base rate 84.2%), the linear ranker achieves a measured <strong>Precision@50 of 0.9600</strong> (vs. <strong>0.8800</strong> for the rule baseline and <strong>0.7361 vs. 0.6758 ROC-AUC</strong>), outperforming deeper tree ensembles that overfit domain-specific patterns. These directional rankings power a four-tier editorial action playbook with explicit human-review guardrails for practical decision-support.
+    </div>
+  </header>
+
+  <!-- 2. INTRODUCTION / PROBLEM -->
+  <section id="introduction">
+    <h2>1. Introduction &amp; Editorial Decision Problem</h2>
+    <p>Consider a managing editor overseeing 16,000+ mature articles across dozens of client domains: rewriting every aging page is prohibitively expensive, yet waiting until rankings collapse forfeits compounding organic traffic. A common heuristic—sorting pages solely by raw search impressions and fixed 180-day update thresholds—frequently pushes high-volume pages updated just 20 days ago to the top of editorial queues while missing decaying mid-tier pages.</p>
+    <p>This study addresses that concrete resource-allocation problem: <strong>given only pre-decision search and user engagement telemetry, how should teams rank eligible pages for editorial intervention?</strong> Rather than seeking opaque complexity, we test whether a calibrated linear model paired with explicit missingness indicators and transparent reason codes outperforms a hand-written rule on domains the model has never seen during training.</p>
+  </section>
+
+  <!-- 3. DATA -->
+  <section id="data">
+    <h2>2. Data, Contract &amp; Public-Safe Governance</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="num">9,841,378</div><div class="lbl">Daily Warehouse Rows Audited (2026-03)</div></div>
+      <div class="kpi"><div class="num">16,726</div><div class="lbl">Eligible Actionable Pages (&ge;500 imp, &ge;90d)</div></div>
+      <div class="kpi"><div class="num">28 Clients</div><div class="lbl">Zero Client Overlap in Holdout Splits</div></div>
+      <div class="kpi"><div class="num">59.55%</div><div class="lbl">Observed Eligible Universe Decline Rate</div></div>
+    </div>
+    <ul>
+      <li><strong>Warehouse Data Contract (<code>month=2026-03</code>):</strong> Prior to modeling, we audited the mid-panel warehouse partition (<code>2026-03-01</code> through <code>2026-03-31</code>; 55 clients, 331,437 unique pages) in DuckDB, confirming zero duplicate <code>(report_date, client_hash_id, content_hash_id)</code> keys and keeping the final <code>2026-06</code> holdout partition strictly sealed. Because GA4 onboarding dates vary across clients, only <code>4.21%</code> of daily rows satisfy <code>ga4_data_available IS TRUE</code>; uninstrumented rows are zero-filled in raw logs and must be filtered explicitly.</li>
+      <li><strong>Modeling Cohort &amp; Exclusions:</strong> From the 30,000-page starter snapshot (<code>content_refresh_anonymized.csv</code>), we include <strong>16,726 eligible pages (55.8%)</strong> with <code>impressions_90d &gt;= 500</code> and <code>content_age_days &gt;= 90</code>, excluding <code>13,274</code> low-volume or newly published pages.</li>
+      <li><strong>Zero-Position Telemetry Separation:</strong> Across the 30,000-page slice, <code>1,205</code> pages record <code>avg_position == 0</code> with a <code>0.66%</code> observed decline rate—representing missing Search Console rank telemetry rather than rank zero. We isolate these rows using a binary <code>has_avg_position</code> indicator.</li>
+      <li><strong>Public-Safe Privacy Standard:</strong> All client identifiers and page keys are pseudonymized hashes; zero client names, URLs, or private user queries appear anywhere in this paper or its supporting code.</li>
+    </ul>
+  </section>
+
+  <!-- 4. METHODOLOGY -->
+  <section id="methodology">
+    <h2>3. Methodology: Features, Honest Split &amp; Leakage Audit</h2>
+    <ul>
+      <li><strong>15 Observable Pre-Decision Features:</strong> Models use strictly pre-decision metrics (<code>content_age_days</code>, <code>days_since_last_update</code>, <code>impressions_90d</code>, <code>log_impressions_90d</code>, <code>avg_position_clean</code>, <code>ctr</code>, <code>word_count</code>, <code>engagement_rate</code>, <code>scroll_rate</code>, <code>ai_traffic_pct</code>) alongside 5 binary missingness flags (<code>has_word_count</code>, <code>has_engagement_rate</code>, <code>has_scroll_rate</code>, <code>has_ai_traffic_pct</code>, <code>has_avg_position</code>). Median imputation and feature scaling are fit strictly inside each training fold.</li>
+      <li><strong>Frozen Week-4 Rule Baseline:</strong> Before training any ML model, we froze a transparent human rule: <code>score = impressions_90d &times; (1 + 0.5 &times; stale + 0.5 &times; strike_zone)</code>, where <code>stale = (days_since_last_update &ge; 180)</code> and <code>strike_zone = (0 &lt; avg_position &le; 20)</code>.</li>
+      <li><strong>Client-Grouped Validation (<code>GroupShuffleSplit</code> &amp; 5-Fold <code>GroupKFold</code>):</strong> Because client-level decline rates vary from <code>0.000</code> to <code>1.000</code> (median <code>0.531</code>), a naive random split leaks all 28 clients across train and test sets. We evaluate on a 75/25 client-holdout split (<code>7</code> unseen clients, <code>1,278</code> pages, <strong>0 overlapping clients</strong>) and verify generalization via 5-fold out-of-fold <code>GroupKFold</code> across all 28 clients.</li>
+      <li><strong>Three-Vector Leakage Ablation:</strong> Label-derived fields (<code>trend_direction</code>, <code>trend_pct</code>) and unshipped product decision flags (<code>health_score</code>, <code>priority_score</code>, <code>action_type</code>) are strictly excluded. Injecting <code>trend_pct</code> as a deliberate leak test jumped holdout <code>ROC-AUC</code> from <code>0.7361</code> to <code>0.9991</code> (<code>Precision@50 = 1.0000</code>), confirming our audit harness detects leakage immediately.</li>
+    </ul>
+  </section>
+
+  <!-- 5. RESULTS -->
+  <section id="results">
+    <h2>4. Results: Model vs. Baseline on Unseen Clients</h2>
+    <p>Evaluated on the exact same unseen client holdout split (<code>n = 1,278</code>, holdout base rate = <code>0.8419</code>), <strong>Logistic Regression</strong> beats the frozen Week-4 rule baseline across every top-K ranking threshold while remaining simpler and more generalizable than deeper tree models.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Model / Baseline (Same Holdout Split)</th>
+            <th>Test N</th>
+            <th>Base Rate</th>
+            <th>Precision@10</th>
+            <th>Precision@20</th>
+            <th>Precision@50</th>
+            <th>ROC-AUC</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Week-4 Frozen Rule Baseline</td>
+            <td>1,278</td>
+            <td>0.8419</td>
+            <td>0.7000</td>
+            <td>0.8500</td>
+            <td>0.8800</td>
+            <td>0.6758</td>
+          </tr>
+          <tr>
+            <td>Dummy Floor (Most Frequent)</td>
+            <td>1,278</td>
+            <td>0.8419</td>
+            <td>0.9000</td>
+            <td>0.8500</td>
+            <td>0.9000</td>
+            <td>0.5000</td>
+          </tr>
+          <tr class="highlight">
+            <td>Logistic Regression (15 Clean Features)</td>
+            <td>1,278</td>
+            <td>0.8419</td>
+            <td>1.0000</td>
+            <td>0.9500</td>
+            <td>0.9600</td>
+            <td>0.7361</td>
+          </tr>
+          <tr>
+            <td>Decision Tree (Depth=3, Readable)</td>
+            <td>1,278</td>
+            <td>0.8419</td>
+            <td>0.6000</td>
+            <td>0.7500</td>
+            <td>0.9000</td>
+            <td>0.7549</td>
+          </tr>
+          <tr>
+            <td>Gradient Boosting (Depth=3)</td>
+            <td>1,278</td>
+            <td>0.8419</td>
+            <td>0.9000</td>
+            <td>0.8500</td>
+            <td>0.8400</td>
+            <td>0.6964</td>
+          </tr>
+          <tr>
+            <td>Random Forest (Depth=6)</td>
+            <td>1,278</td>
+            <td>0.8419</td>
+            <td>0.4000</td>
+            <td>0.6000</td>
+            <td>0.7200</td>
+            <td>0.7163</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CHART 1: PRECISION@50 & ROC-AUC SVG -->
+    <div class="chart-card">
+      <div class="chart-title">Figure 1. Unseen Client Holdout Comparison: Precision@50 and ROC-AUC (n = 1,278)</div>
+      <svg viewBox="0 0 760 230" width="100%" role="img" aria-label="Bar chart comparing Precision at 50 and ROC-AUC across models">
+        <line x1="70" y1="20" x2="70" y2="185" stroke="#94a3b8" stroke-width="1"/>
+        <line x1="70" y1="185" x2="730" y2="185" stroke="#94a3b8" stroke-width="1"/>
+        <line x1="70" y1="54.5" x2="730" y2="54.5" stroke="#dc2626" stroke-dasharray="4,4" stroke-width="1.2"/>
+        <text x="545" y="49" fill="#dc2626" font-size="11" font-weight="600">Holdout Base Rate: 0.842</text>
+
+        <rect x="95" y="48.6" width="32" height="136.4" fill="#1d4ed8" rx="2"/>
+        <text x="111" y="43" text-anchor="middle" font-size="10" fill="#0f172a">0.88</text>
+        <rect x="131" y="80.3" width="32" height="104.7" fill="#0d9488" rx="2"/>
+        <text x="147" y="75" text-anchor="middle" font-size="10" fill="#0f172a">0.68</text>
+        <text x="129" y="203" text-anchor="middle" font-size="11" fill="#334155">Week-4 Rule</text>
+
+        <rect x="230" y="36.2" width="32" height="148.8" fill="#1d4ed8" rx="2"/>
+        <text x="246" y="31" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">0.96</text>
+        <rect x="266" y="70.9" width="32" height="114.1" fill="#0d9488" rx="2"/>
+        <text x="282" y="65" text-anchor="middle" font-size="10" font-weight="700" fill="#0d9488">0.74</text>
+        <text x="264" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Logistic Reg.</text>
+
+        <rect x="365" y="45.5" width="32" height="139.5" fill="#1d4ed8" rx="2"/>
+        <text x="381" y="40" text-anchor="middle" font-size="10" fill="#0f172a">0.90</text>
+        <rect x="401" y="68.0" width="32" height="117.0" fill="#0d9488" rx="2"/>
+        <text x="417" y="63" text-anchor="middle" font-size="10" fill="#0f172a">0.75</text>
+        <text x="399" y="203" text-anchor="middle" font-size="11" fill="#334155">Decision Tree</text>
+
+        <rect x="500" y="54.8" width="32" height="130.2" fill="#1d4ed8" rx="2"/>
+        <text x="516" y="49" text-anchor="middle" font-size="10" fill="#0f172a">0.84</text>
+        <rect x="536" y="77.1" width="32" height="107.9" fill="#0d9488" rx="2"/>
+        <text x="552" y="72" text-anchor="middle" font-size="10" fill="#0f172a">0.70</text>
+        <text x="534" y="203" text-anchor="middle" font-size="11" fill="#334155">Grad. Boost</text>
+
+        <rect x="635" y="73.4" width="32" height="111.6" fill="#1d4ed8" rx="2"/>
+        <text x="651" y="68" text-anchor="middle" font-size="10" fill="#0f172a">0.72</text>
+        <rect x="671" y="74.0" width="32" height="111.0" fill="#0d9488" rx="2"/>
+        <text x="687" y="69" text-anchor="middle" font-size="10" fill="#0f172a">0.72</text>
+        <text x="669" y="203" text-anchor="middle" font-size="11" fill="#334155">Random Forest</text>
+
+        <rect x="75" y="10" width="12" height="12" fill="#1d4ed8" rx="2"/>
+        <text x="92" y="20" font-size="11" fill="#334155">Precision@50</text>
+        <rect x="180" y="10" width="12" height="12" fill="#0d9488" rx="2"/>
+        <text x="197" y="20" font-size="11" fill="#334155">ROC-AUC</text>
+      </svg>
+      <div class="chart-caption"><strong>Takeaway:</strong> Regularized Logistic Regression lifts Precision@50 by +8.0 percentage points over the Week-4 rule baseline (0.96 vs. 0.88), whereas deeper tree ensembles degrade on unseen client domains.</div>
+    </div>
+
+    <!-- CHART 2: PERMUTATION IMPORTANCE SVG -->
+    <div class="chart-card">
+      <div class="chart-title">Figure 2. What the Model Leans On: Holdout Permutation Importance (Mean ROC-AUC Drop)</div>
+      <svg viewBox="0 0 760 195" width="100%" role="img" aria-label="Horizontal bar chart of top permutation importance features">
+        <line x1="185" y1="15" x2="185" y2="165" stroke="#94a3b8" stroke-width="1"/>
+        <line x1="185" y1="165" x2="720" y2="165" stroke="#94a3b8" stroke-width="1"/>
+
+        <text x="178" y="36" text-anchor="end" font-size="12" fill="#0f172a">content_age_days</text>
+        <rect x="185" y="22" width="461" height="19" fill="#2563eb" rx="2"/>
+        <text x="653" y="36" font-size="11" font-weight="600" fill="#0f172a">0.0923</text>
+
+        <text x="178" y="66" text-anchor="end" font-size="12" fill="#0f172a">has_word_count</text>
+        <rect x="185" y="52" width="416" height="19" fill="#2563eb" rx="2"/>
+        <text x="608" y="66" font-size="11" font-weight="600" fill="#0f172a">0.0833</text>
+
+        <text x="178" y="96" text-anchor="end" font-size="12" fill="#0f172a">ctr</text>
+        <rect x="185" y="82" width="247" height="19" fill="#3b82f6" rx="2"/>
+        <text x="439" y="96" font-size="11" fill="#0f172a">0.0494</text>
+
+        <text x="178" y="126" text-anchor="end" font-size="12" fill="#0f172a">avg_position_clean</text>
+        <rect x="185" y="112" width="236" height="19" fill="#3b82f6" rx="2"/>
+        <text x="428" y="126" font-size="11" fill="#0f172a">0.0472</text>
+
+        <text x="178" y="156" text-anchor="end" font-size="12" fill="#0f172a">scroll_rate</text>
+        <rect x="185" y="142" width="132" height="19" fill="#60a5fa" rx="2"/>
+        <text x="324" y="156" font-size="11" fill="#0f172a">0.0264</text>
+      </svg>
+      <div class="chart-caption"><strong>Takeaway:</strong> Out-of-sample risk relies on domain-plausible lifecycle and engagement signals (page age, metadata completeness, CTR, and rank position) with no single-feature leakage spike.</div>
+    </div>
+
+    <h3>Before vs. After Validation Audit</h3>
+    <p>Comparing a naive row-level random split (<code>ShuffleSplit</code>, where all 28 clients leak across train and test sets) against a strict client-grouped split confirms that pooling clients without grouping masks cross-domain variance: across all 28 clients in 5-fold <code>GroupKFold</code> out-of-fold evaluation, overall <code>ROC-AUC</code> is <strong>0.6248</strong> with a mean fold <strong>Precision@50 of 0.7760</strong> (vs. the <code>0.5955</code> eligible universe base rate).</p>
+  </section>
+
+  <!-- 6. LIMITATIONS -->
+  <section id="limitations">
+    <h2>5. Limitations &amp; Honest Framing</h2>
+    <div class="callout-warn">
+      <strong>Scope Boundary:</strong> All findings in this paper represent <strong>observed, measured, directional decision-support</strong> patterns on a retrospective snapshot—not causal proof that editing any given URL will generate a specific percentage traffic increase.
+    </div>
+    <ul>
+      <li><strong>Observational Proxy vs. Causal Intervention:</strong> Because <code>is_declining_label</code> is derived from trailing search trajectory (<code>trend_direction == "down"</code>) without a randomized refresh holdout, rankings identify where decline patterns are concentrated rather than estimating causal treatment lift.</li>
+      <li><strong>Cross-Client Generalization Spread:</strong> Client-level decline rates span <code>0.000</code> to <code>1.000</code>, producing a <code>&plusmn;0.1155</code> standard deviation across <code>GroupKFold</code> folds. Models must be recalibrated quarterly or whenever client mix shifts.</li>
+      <li><strong>Recent-Edit False Positives:</strong> In holdout error reviews, high-impression pages edited within the last 20–48 days (<code>1,456</code> items in the actionable queue) can still receive elevated risk scores while rankings stabilize post-edit.</li>
+    </ul>
+  </section>
+
+  <!-- 7. RANKED RECOMMENDATIONS -->
+  <section id="recommendations">
+    <h2>6. Ranked Recommendations: Editorial Content Action Playbook</h2>
+    <p>Scoring all <strong>16,726 eligible pages</strong> out-of-sample via 5-fold <code>GroupKFold</code> and weighting risk by expected clicks at risk yields four operational tiers (Top-50 queue observed decline rate: <strong>76.0%</strong> vs. <strong>59.6%</strong> base rate, a <strong>+16.5 pp</strong> lift):</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Priority Tier &amp; Action Label</th>
+            <th>Reason Code</th>
+            <th>Eligible Pages</th>
+            <th>Observed Decline Rate</th>
+            <th>Editorial Protocol</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td>1. <code>FULL_CONTENT_REFRESH</code></td>
+            <td><code>high_risk_stale_strike_zone</code></td>
+            <td>7</td>
+            <td>100.0%</td>
+            <td>Immediate full rewrite &amp; freshness pass (&ge;180d old, rank 1–20, risk &ge;0.65).</td>
+          </tr>
+          <tr>
+            <td>2. <code>CTR_AND_SNIPPET_AUDIT</code></td>
+            <td><code>high_risk_strike_zone_ctr</code></td>
+            <td>2,039</td>
+            <td>77.0%</td>
+            <td>Low-cost title/meta &amp; SERP-feature check before full rewrite (&lt;180d, rank 1–20).</td>
+          </tr>
+          <tr>
+            <td>3. <code>STRUCTURAL_CONSOLIDATION_CHECK</code></td>
+            <td><code>elevated_risk_deep_or_unranked</code></td>
+            <td>297</td>
+            <td>72.1%</td>
+            <td>Verify Search Console query alignment or merge deep-ranked (&gt;20) pages.</td>
+          </tr>
+          <tr>
+            <td>4. <code>MONITOR_ONLY</code></td>
+            <td><code>moderate_or_low_risk</code></td>
+            <td>14,383</td>
+            <td>56.8%</td>
+            <td>Passive tracking only (risk &lt;0.65); zero manual editorial hours spent.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CHART 3: PLAYBOOK TIER DECLINE RATES SVG -->
+    <div class="chart-card">
+      <div class="chart-title">Figure 3. Observed Decline Rate Across Action Playbook Tiers (n = 16,726 Eligible Pages)</div>
+      <svg viewBox="0 0 760 175" width="100%" role="img" aria-label="Horizontal bar chart of observed decline rates by playbook tier">
+        <line x1="235" y1="15" x2="235" y2="145" stroke="#94a3b8" stroke-width="1"/>
+        <line x1="235" y1="145" x2="720" y2="145" stroke="#94a3b8" stroke-width="1"/>
+        <line x1="491.1" y1="15" x2="491.1" y2="145" stroke="#dc2626" stroke-dasharray="4,4" stroke-width="1.2"/>
+        <text x="496" y="138" fill="#dc2626" font-size="10.5" font-weight="600">Universe Base Rate: 59.6%</text>
+
+        <text x="228" y="36" text-anchor="end" font-size="11.5" font-weight="600" fill="#0f172a">FULL_CONTENT_REFRESH (n=7)</text>
+        <rect x="235" y="22" width="430" height="19" fill="#0f766e" rx="2"/>
+        <text x="672" y="36" font-size="11" font-weight="700" fill="#0f766e">100.0%</text>
+
+        <text x="228" y="66" text-anchor="end" font-size="11.5" fill="#0f172a">CTR_AND_SNIPPET_AUDIT (n=2,039)</text>
+        <rect x="235" y="52" width="330.9" height="19" fill="#1d4ed8" rx="2"/>
+        <text x="573" y="66" font-size="11" font-weight="600" fill="#1d4ed8">77.0%</text>
+
+        <text x="228" y="96" text-anchor="end" font-size="11.5" fill="#0f172a">CONSOLIDATION_CHECK (n=297)</text>
+        <rect x="235" y="82" width="309.8" height="19" fill="#3b82f6" rx="2"/>
+        <text x="552" y="96" font-size="11" fill="#0f172a">72.1%</text>
+
+        <text x="228" y="126" text-anchor="end" font-size="11.5" fill="#64748b">MONITOR_ONLY (n=14,383)</text>
+        <rect x="235" y="112" width="244.3" height="19" fill="#94a3b8" rx="2"/>
+        <text x="486" y="126" font-size="11" fill="#475569">56.8%</text>
+      </svg>
+      <div class="chart-caption"><strong>Takeaway:</strong> Actionable tiers isolate cohorts with 72.1%–100.0% observed decline rates, freeing editors from manually auditing the 14,383 lower-risk pages in MONITOR_ONLY.</div>
+    </div>
+
+    <h3>Human-Review Guardrails &amp; No-Go Automation List</h3>
+    <ul>
+      <li><strong>Mandatory Editor Checks:</strong> Hold pages updated within <code>&lt;60</code> days (<code>1,456</code> flagged items) for cool-down verification, inspect SERP features on top-3 low-CTR pages (<code>43</code> items), and cap single-client queue share at <code>&le;35%</code>.</li>
+      <li><strong>Never Automate (No-Go List):</strong> Never auto-publish LLM-generated rewrites, auto-delete or <code>301</code>-redirect URLs, auto-overwrite title tags, or evaluate individual writer performance using observational risk scores.</li>
+    </ul>
+  </section>
+
+  <!-- 8. REPRODUCIBILITY -->
+  <section id="reproducibility">
+    <h2>7. Reproducibility &amp; Code Artifacts</h2>
+    <p>Every table, split, leakage check, and chart in this paper can be reproduced top-to-bottom using <code>RANDOM_SEED = 42</code> from our public GitHub repository:</p>
+    <ul>
+      <li><strong>Repository:</strong> <a href="https://github.com/burhannyasa/Flyrank-ML-Internship" target="_blank" rel="noopener">github.com/burhannyasa/Flyrank-ML-Internship</a></li>
+      <li><strong>Capstone Master Notebook:</strong> <code>work/notebooks/capstone.ipynb</code></li>
+      <li><strong>Supporting Pipeline Notebooks:</strong> <code>work/notebooks/w03_data_contract.ipynb</code> (warehouse contract), <code>work/notebooks/w04_baseline_score.ipynb</code> (frozen rule baseline), <code>work/notebooks/w05_model.ipynb</code> (model selection), <code>work/notebooks/w06_validation_audit.ipynb</code> (split &amp; leakage audit), and <code>work/notebooks/w07_action_playbook.ipynb</code> (editorial playbook &amp; monitoring triggers).</li>
+    </ul>
+  </section>
+
+  <!-- 9. ACKNOWLEDGMENTS & DATA CREDIT -->
+  <section id="acknowledgments">
+    <h2>8. Acknowledgments &amp; Data Credit</h2>
+    <p>Built on the <strong>FlyRank ML Internship dataset</strong> (<a href="https://flyrank.ai" target="_blank" rel="noopener">https://flyrank.ai</a>). All empirical claims follow strict non-causal decision-support framing and public-safe anonymization standards.</p>
+  </section>
+
+  <footer>
+    Burhan Yasa &middot; FlyRank Machine Learning Internship Capstone &middot; Hosted via GitHub Pages
+  </footer>
+
+</div>
+</body>
+</html>
